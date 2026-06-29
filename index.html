@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Zambia Bank Customer Transaction Behaviour | Mutila Kasonkomona</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Mono:wght@300;400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+  :root{--black:#090c0f;--dark:#0e1318;--card:#131a22;--border:#1e2a35;--gold:#c9a84c;--white:#f0ece4;--muted:#6b7a8d;--teal:#2a8f6f;--red:#c0392b;--blue:#2e86ab;--orange:#e67e22;}
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--black);color:var(--white);font-family:'DM Sans',sans-serif;font-weight:300;line-height:1.7;}
+  header{background:var(--dark);border-bottom:1px solid var(--border);padding:3rem 2rem 2.5rem;text-align:center;}
+  .back-link{display:inline-block;font-family:'DM Mono',monospace;font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);text-decoration:none;margin-bottom:2rem;}
+  .back-link:hover{color:var(--gold);}
+  .project-tag{font-family:'DM Mono',monospace;font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--blue);margin-bottom:1rem;}
+  h1{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,3rem);font-weight:900;line-height:1.1;margin-bottom:1rem;max-width:720px;margin-left:auto;margin-right:auto;}
+  h1 span{color:var(--gold);}
+  .meta{display:flex;justify-content:center;gap:2rem;flex-wrap:wrap;margin-top:1.5rem;}
+  .meta-item{font-family:'DM Mono',monospace;font-size:0.72rem;letter-spacing:0.1em;color:var(--muted);}
+  .meta-item strong{color:var(--white);}
+  main{max-width:900px;margin:0 auto;padding:3.5rem 2rem 5rem;}
+  .kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);margin-bottom:3.5rem;}
+  .kpi-card{background:var(--card);padding:1.5rem;text-align:center;}
+  .kpi-value{font-family:'Playfair Display',serif;font-size:1.7rem;font-weight:900;line-height:1;margin-bottom:0.4rem;}
+  .kpi-label{font-family:'DM Mono',monospace;font-size:0.62rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);}
+  h2{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:700;color:var(--white);margin-bottom:1rem;padding-bottom:0.6rem;border-bottom:1px solid var(--border);}
+  h3{font-family:'DM Mono',monospace;font-size:0.85rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold);margin:1.8rem 0 0.6rem;}
+  p{color:#b0aaa0;margin-bottom:1rem;font-size:0.95rem;}
+  section{margin-bottom:3.5rem;}
+  .chart-block{background:var(--dark);border:1px solid var(--border);padding:1.5rem;margin:1.5rem 0;text-align:center;}
+  .chart-block img{width:100%;height:auto;display:block;}
+  .chart-caption{font-family:'DM Mono',monospace;font-size:0.68rem;letter-spacing:0.1em;color:var(--muted);margin-top:0.8rem;}
+  .finding{background:var(--card);border-left:3px solid var(--gold);padding:1rem 1.5rem;margin-bottom:1rem;font-size:0.9rem;color:#b0aaa0;}
+  .finding strong{color:var(--white);}
+  .finding.teal{border-left-color:var(--teal);}
+  .finding.red{border-left-color:var(--red);}
+  .finding.blue{border-left-color:var(--blue);}
+  .tools-row{display:flex;gap:0.6rem;flex-wrap:wrap;margin-top:1rem;}
+  .tool-chip{background:var(--card);border:1px solid var(--border);font-family:'DM Mono',monospace;font-size:0.7rem;letter-spacing:0.08em;padding:0.3rem 0.8rem;color:var(--gold);}
+  pre{background:var(--card);border:1px solid var(--border);padding:1.2rem 1.5rem;overflow-x:auto;font-family:'DM Mono',monospace;font-size:0.78rem;line-height:1.65;color:#9db8cc;margin:1rem 0;}
+  .cm{color:var(--muted);}.ck{color:var(--gold);}.cs{color:var(--teal);}
+  footer{text-align:center;padding:2rem;border-top:1px solid var(--border);font-family:'DM Mono',monospace;font-size:0.68rem;letter-spacing:0.1em;color:var(--muted);}
+  footer a{color:var(--gold);text-decoration:none;}
+  @media(max-width:640px){.kpi-grid{grid-template-columns:1fr 1fr;}}
+</style>
+</head>
+<body>
+<header>
+  <a href="../index.html" class="back-link">← Back to Portfolio</a>
+  <div class="project-tag">Banking · Customer Analytics · Transaction Behaviour · Fraud Detection · 2024</div>
+  <h1>Zambia Bank Customer<br/><span>Transaction Behaviour Analysis 2024</span></h1>
+  <div class="meta">
+    <div class="meta-item"><strong>Author</strong> &nbsp;Mutila Kasonkomona</div>
+    <div class="meta-item"><strong>Tools</strong> &nbsp;Python, Pandas, Matplotlib</div>
+    <div class="meta-item"><strong>Context</strong> &nbsp;5,000 Transactions · 7 Provinces · 5 Segments</div>
+    <div class="meta-item"><strong>Year</strong> &nbsp;2024</div>
+  </div>
+</header>
+<main>
+  <div class="kpi-grid">
+    <div class="kpi-card"><div class="kpi-value" style="color:var(--gold);">ZMW 100.6M</div><div class="kpi-label">Total Transaction Volume</div></div>
+    <div class="kpi-card"><div class="kpi-value" style="color:var(--blue);">37.8%</div><div class="kpi-label">Mobile Banking Share</div></div>
+    <div class="kpi-card"><div class="kpi-value" style="color:var(--red);">0.68%</div><div class="kpi-label">Fraud Rate</div></div>
+    <div class="kpi-card"><div class="kpi-value" style="color:var(--teal);">ZMW 20,125</div><div class="kpi-label">Average Transaction</div></div>
+  </div>
+
+  <section>
+    <h2>Project Overview</h2>
+    <p>Understanding how customers transact — which channels they use, when they transact, how much they spend, and where suspicious patterns emerge — is foundational to modern banking analytics. This type of analysis feeds directly into product decisions, marketing segmentation, fraud prevention, and channel investment strategy.</p>
+    <p>This project analyses 5,000 bank transactions across 7 Zambian provinces, 5 customer segments, and 6 banking channels. It examines transaction volume trends, channel preferences by segment, hourly patterns, provincial distribution, and early fraud signals based on transaction timing and amount anomalies.</p>
+    <div class="tools-row">
+      <span class="tool-chip">Python 3</span><span class="tool-chip">Pandas</span><span class="tool-chip">Matplotlib</span><span class="tool-chip">NumPy</span><span class="tool-chip">Fraud Analytics</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Dashboard & Visualisations</h2>
+    <h3>8-Panel Transaction Behaviour Dashboard</h3>
+    <p>The dashboard covers monthly volume trends, channel usage by volume, average transaction by customer segment, hourly transaction patterns with fraud risk hours highlighted, transaction type breakdown, fraud rate by hour, provincial volume distribution, and a channel-segment usage heatmap.</p>
+    <div class="chart-block">
+      <img src="transaction_behaviour_dashboard.png" alt="Zambia Bank Transaction Behaviour Dashboard 2024"/>
+      <div class="chart-caption">Fig 1. Eight-panel transaction behaviour dashboard — 5,000 transactions, 7 provinces, 5 segments, 2024</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Key Findings</h2>
+    <div class="finding blue"><strong>1. Mobile banking is the dominant channel at 37.8% of volume — and growing.</strong><br/>Mobile banking has overtaken ATM and branch transactions in both volume and frequency. Banks should prioritise mobile platform investment, particularly for Retail and Youth segments who show the highest mobile adoption rates.</div>
+    <div class="finding"><strong>2. December transactions spike 40% above the annual average.</strong><br/>The festive season creates a predictable and significant surge in transaction volume. Banks need to ensure mobile infrastructure, ATM cash availability, and fraud monitoring are all scaled up from November through early January.</div>
+    <div class="finding red"><strong>3. Late-night transactions (midnight to 5am) carry significantly elevated fraud risk.</strong><br/>Fraud rates are highest between 00:00 and 05:00 — a period of low transaction volume but disproportionate suspicious activity. Implementing real-time fraud scoring with stricter thresholds during these hours would materially reduce fraud exposure.</div>
+    <div class="finding teal"><strong>4. Corporate segment drives disproportionate transaction value despite low volume.</strong><br/>Corporate customers represent a small share of transaction count but account for the largest share of total value. Dedicated relationship management and premium digital banking tools for this segment offer the highest return on investment.</div>
+  </section>
+
+  <section>
+    <h2>Code Sample</h2>
+<pre><span class="cm"># Fraud flag — elevated risk for large late-night transactions</span>
+fraud_prob = np.where(
+    (amounts > np.percentile(amounts, 95)) & (hours < 5), 0.15,
+    np.where(amounts > np.percentile(amounts, 90), 0.03, 0.005)
+)
+
+<span class="cm"># Payday spike — end of month transactions are 35% higher</span>
+amounts = np.where(
+    (days >= 25) | (days <= 2),
+    amounts * 1.35, amounts
+)
+
+<span class="cm"># Channel × Segment usage heatmap</span>
+ch_seg = df.groupby([<span class="cs">"Customer_Segment"</span>, <span class="cs">"Channel"</span>])[<span class="cs">"Amount_ZMW"</span>].sum().unstack()
+ch_seg_norm = ch_seg.div(ch_seg.sum(axis=1), axis=0) * 100</pre>
+    <p>Full source code on <a href="https://github.com/CodeWithRas" style="color:var(--gold);">GitHub →</a></p>
+  </section>
+</main>
+<footer>Mutila Kasonkomona &nbsp;·&nbsp; Data Analyst, Lusaka &nbsp;·&nbsp;<a href="https://github.com/CodeWithRas">GitHub</a> &nbsp;·&nbsp;<a href="mailto:officialmutila@gmail.com">officialmutila@gmail.com</a> &nbsp;·&nbsp;<a href="https://wa.me/260972008816">WhatsApp</a></footer>
+</body>
+</html>
